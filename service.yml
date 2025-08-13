@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+ name: service-node-db-app
+spec: 
+ ports:
+  -name: http
+  port: 8080
+  targetPorts: 3000
+ selectors:
+  app: node-db-app
+ type: LoadBalancer
